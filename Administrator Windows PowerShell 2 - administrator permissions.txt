@@ -1,0 +1,24 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\nirta> Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform -NoRestart
+WARNING: Restart is suppressed because NoRestart is specified.
+
+
+Path          :
+Online        : True
+RestartNeeded : True
+
+
+
+PS C:\Users\nirta> Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux -NoRestart
+WARNING: Restart is suppressed because NoRestart is specified.
+
+
+Path          :
+Online        : True
+RestartNeeded : True
+
+
+
+PS C:\Users\nirta>

@@ -1,0 +1,81 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\nirta> git --version
+git version 2.56.1.windows.1
+PS C:\Users\nirta> python --version
+Python
+PS C:\Users\nirta> winget install Python.Python.3.12
+Found Python 3.12 [Python.Python.3.12] Version 3.12.10
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+  ██████████████████████████████  25.7 MB / 25.7 MB
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+PS C:\Users\nirta> git config --global --list
+user.name=Ni.T
+user.email=nir.tamar1@gmail.com
+PS C:\Users\nirta> git config --global init.defultBranch main
+PS C:\Users\nirta> python --version
+Python
+PS C:\Users\nirta> $env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User")
+PS C:\Users\nirta> python --version
+Python
+PS C:\Users\nirta> py --version
+Python 3.12.10
+PS C:\Users\nirta> docker --version
+docker : The term 'docker' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ docker --version
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (docker:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\nirta> docker ps
+docker : The term 'docker' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ docker ps
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (docker:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\nirta>
+PS C:\Users\nirta> winget install Docker.DockerDesktop
+Found Docker Desktop [Docker.DockerDesktop] Version 4.101.0
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe
+  ██████████████████████████████   575 MB /  575 MB
+Successfully verified installer hash
+Starting package install...
+The installer will request to run as administrator. Expect a prompt.
+Successfully installed
+PS C:\Users\nirta> Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform
+Enable-WindowsOptionalFeature : The requested operation requires elevation.
+At line:1 char:1
++ Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Enable-WindowsOptionalFeature], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.EnableWindowsOptionalFeatureCommand
+
+PS C:\Users\nirta> Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform -NoRestart
+Enable-WindowsOptionalFeature : The requested operation requires elevation.
+At line:1 char:1
++ Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Enable-WindowsOptionalFeature], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.EnableWindowsOptionalFeatureCommand
+
+PS C:\Users\nirta> Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux -NoRestart
+Enable-WindowsOptionalFeature : The requested operation requires elevation.
+At line:1 char:1
++ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Enable-WindowsOptionalFeature], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.EnableWindowsOptionalFeatureCommand
+
+PS C:\Users\nirta>
