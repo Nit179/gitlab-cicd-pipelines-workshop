@@ -1,6 +1,10 @@
+include:
+  - template: Security/Secret-Detection.gitlab-ci.yml
+
 stages:
   - lint
   - test
+  - security
   - build
 
 # Set default image for all Jobs
@@ -22,6 +26,7 @@ unit_tests:
     - pip install -r requirements.txt
   script:
     - pytest --junitxml=report.xml
+    - 'echo "Testing masked variable: $PROD_API_SECRET"'
   artifacts:
     when: always
     paths:
