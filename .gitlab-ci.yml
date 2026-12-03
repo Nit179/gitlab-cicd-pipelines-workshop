@@ -54,4 +54,4 @@ sync_to_github:
   rules:
     - if: $CI_COMMIT_BRANCH == "main"
   script:
-    - git push https://github.com/Nit179/gitlab-cicd-pipelines-workshop.git HEAD:main
+    - git push --force https://oauth2:${GITHUB_TOKEN}@github.com/Nit179/gitlab-cicd-pipelines-workshop.git HEAD:main
