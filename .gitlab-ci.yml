@@ -50,7 +50,9 @@ build_docker_image:
 # Stage 4: Sync stage to CI pipeline for pushing Docker image to GitHub
 sync_to_github:
   stage: sync
-  image: alpine/git:latest
+  image: 
+    name: alpine/git:latest
+    entrypoint: [""]
   rules:
     - if: $CI_COMMIT_BRANCH == "main"
   script:
