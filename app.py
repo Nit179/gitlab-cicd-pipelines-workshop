@@ -1,4 +1,4 @@
-AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
+#AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
 
 import os
 from flask import Flask, jsonify, request
